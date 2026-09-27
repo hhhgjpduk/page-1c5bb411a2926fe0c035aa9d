@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://a.rkcujx.cn/sitemap.xml
